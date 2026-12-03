@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="A cat on a hill pointing at a falling star — Hi, I'm wsci557"/>
+  <img src="./assets/header.svg" width="100%" alt="A cat on a hill pointing at a falling star — Hi, I'm hijakead"/>
 </p>
 
 <p align="center">
@@ -26,11 +26,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-1B2550?style=for-the-badge&logo=python&logoColor=FFE27A"/>
   <img src="https://img.shields.io/badge/JavaScript-1B2550?style=for-the-badge&logo=javascript&logoColor=FFE27A"/>
-  <img src="https://img.shields.io/badge/TypeScript-1B2550?style=for-the-badge&logo=typescript&logoColor=FFE27A"/>
   <img src="https://img.shields.io/badge/React-1B2550?style=for-the-badge&logo=react&logoColor=FFE27A"/>
   <img src="https://img.shields.io/badge/HTML5-1B2550?style=for-the-badge&logo=html5&logoColor=FFE27A"/>
   <img src="https://img.shields.io/badge/CSS3-1B2550?style=for-the-badge&logo=css3&logoColor=FFE27A"/>
-  <img src="https://img.shields.io/badge/Figma-1B2550?style=for-the-badge&logo=figma&logoColor=FFE27A"/>
   <img src="https://img.shields.io/badge/Git-1B2550?style=for-the-badge&logo=git&logoColor=FFE27A"/>
 </p>
 
