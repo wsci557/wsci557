@@ -30,6 +30,8 @@
   <img src="https://img.shields.io/badge/HTML5-1B2550?style=for-the-badge&logo=html5&logoColor=FFE27A"/>
   <img src="https://img.shields.io/badge/CSS3-1B2550?style=for-the-badge&logo=css3&logoColor=FFE27A"/>
   <img src="https://img.shields.io/badge/Git-1B2550?style=for-the-badge&logo=git&logoColor=FFE27A"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-1B2550?style=for-the-badge&logo=cplusplus&logoColor=FFE27A"/>
+  <img src="https://img.shields.io/badge/C-1B2550?style=for-the-badge&logo=c&logoColor=FFE27A"/>
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="70%"/></p>
